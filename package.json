@@ -1,0 +1,11 @@
+{
+  "name": "simbeng-ride",
+  "version": "1.0.0",
+  "description": "Mobile-first ride-hailing app connecting riders and drivers directly.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
